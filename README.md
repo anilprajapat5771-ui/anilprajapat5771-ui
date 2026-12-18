@@ -7,7 +7,7 @@ I'm a data analyst with 6+ years across financial services, real estate and hosp
 - 📊 Currently **Manager – MIS at Bhumika Realty**, where I own the Power BI sales report (Direct vs. Channel Partner, RM/TL performance, lead-to-sale funnel)
 - ⚙️ I automate the repetitive parts: SQL → Google Sheets pipelines, Python Excel formatting, Apps Script & n8n workflows
 - 🧾 My background is in audit (CA Intermediate, ICAI), so I care a lot about data accuracy and reconciliation
-- 📫 You can reach me on [LinkedIn](https://www.linkedin.com/in/anil-prajapat-56a885191)
+- 📫 You can reach me on [LinkedIn](https://www.linkedin.com/in/anil-prajapat-data)
 
 ---
 
