@@ -16,9 +16,8 @@ I'm a data analyst with 6+ years across financial services, real estate and hosp
 | Project | What it shows | Tools |
 |---|---|---|
 | [**Financial Performance – Power BI Dashboard**](https://github.com/anilprajapat5771-ui/financial-performance-powerbi-dashboard) | 5-page report answering 3 business questions, with DAX time intelligence, dynamic answer cards and a data-quality page | Power BI, DAX, Power Query |
-| [**Customer RFM Segmentation**](https://github.com/anilprajapat5771-ui/sql-customer-rfm-segmentation) | RFM scoring with window functions, 8 actionable segments, and win-back campaign tracking | SQL (MySQL), Python |
+| [**Customer Win-Back Automation**](https://github.com/anilprajapat5771-ui/sql-customer-rfm-segmentation) | Daily VIP / Loyal / Regular / Inactive / Dormant buckets from POS data, one-click SQL → Google Sheets refresh, Inactive & Dormant pushed to CRM for calling, re-entry tracked in SQL, win-back report and VIP attention list | SQL (MySQL), Google Apps Script, Google Sheets, CRM webhook / n8n |
 | [**Sales MIS Report Automation**](https://github.com/anilprajapat5771-ui/python-excel-mis-automation) | One command turns a raw CRM export into a formatted 6-sheet MIS workbook | Python, pandas, openpyxl |
-| [**Menu Profitability & Engineering**](https://github.com/anilprajapat5771-ui/menu-profitability-analysis) | Recipe-level plate costing with yield, a Stars/Plowhorses/Puzzles/Dogs matrix, and a price what-if | Python, pandas, matplotlib |
 
 > Portfolio repos use public or synthetic data. My work projects run on confidential company data, so they are summarized below instead.
 
